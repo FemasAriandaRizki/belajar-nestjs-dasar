@@ -1,3 +1,15 @@
+<!-- 
+main: Kode utama yang bersih dan sudah berjalan lancar (Production ready).
+
+setup/config: Branch khusus untuk setting awal (konfigurasi Database, TypeORM/Prisma, Env).
+
+feature/users: Branch untuk membuat CRUD Users (Controller, Service, Module User).
+
+feature/auth: Branch untuk Login/Register (JWT, Guard).
+
+feature/products: Branch untuk CRUD produk (jika ada studi kasus toko).
+ -->
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
